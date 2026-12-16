@@ -1,0 +1,7 @@
+Inserted: 6
+Skipped duplicates: 1
+Invalid rows: 3
+  - line 8: name is empty
+  - line 9: invalid email 'not-an-email'
+  - line 10: name looks like a spreadsheet formula
+Users in users.db: 6

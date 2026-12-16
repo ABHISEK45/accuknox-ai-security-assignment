@@ -1,0 +1,12 @@
+Students: 10
+Average score: 76.2
+Median score:  77.0
+Highest: Vihaan (95)
+Lowest:  Rohan (54)
+
+Skipped 3 invalid record(s):
+  - Ghost: missing score
+  - Overflow: score 140 is outside 0-100
+  - record 12: missing name
+
+Chart saved to /home/claude/accuknox-ai-security-assignment/docs/scores_chart.png

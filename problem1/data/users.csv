@@ -1,0 +1,11 @@
+name,email
+Aarav Sharma,aarav.sharma@example.com
+Diya Patel,diya.patel@example.com
+Kabir Singh,kabir.singh@example.com
+Meera Iyer,MEERA.IYER@example.com
+Rohan Gupta,rohan.gupta@example.com
+Meera Iyer,meera.iyer@example.com
+,no.name@example.com
+Sara Khan,not-an-email
+=HYPERLINK("http://evil.example"),attacker@example.com
+"Verma, Ishita",ishita.verma@example.com

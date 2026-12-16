@@ -1,0 +1,14 @@
+Fetched 11 books, 10 new, 10 in books.db
+
+ID  Title                                     Author                          Year
+--  ----------------------------------------  ------------------------------  ----
+6   Operating System Concepts                 Abraham Silberschatz            1983
+5   Introduction to Algorithms                Thomas H. Cormen                1990
+2   The Pragmatic Programmer                  Andrew Hunt, David Thomas       1999
+7   Computer Networking: A Top-Down Approach  James F. Kurose                 2000
+11  Robert'); DROP TABLE books;--             Bobby Tables                    2007
+1   Clean Code                                Robert C. Martin                2008
+4   Fluent Python                             Luciano Ramalho                 2015
+3   Designing Data-Intensive Applications     Martin Kleppmann                2017
+8   Hands-On Large Language Models            Jay Alammar, Maarten Grootendo  2024
+10  Book With A Bad Year                      Test Author                     -   

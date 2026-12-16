@@ -1,0 +1,14 @@
+[
+  {"title": "Clean Code", "author": "Robert C. Martin", "publication_year": 2008},
+  {"title": "The Pragmatic Programmer", "author": "Andrew Hunt, David Thomas", "publication_year": 1999},
+  {"title": "Designing Data-Intensive Applications", "author": "Martin Kleppmann", "publication_year": 2017},
+  {"title": "Fluent Python", "author": "Luciano Ramalho", "publication_year": 2015},
+  {"title": "Introduction to Algorithms", "author": "Thomas H. Cormen", "publication_year": 1990},
+  {"title": "Operating System Concepts", "author": "Abraham Silberschatz", "publication_year": "1983"},
+  {"title": "Computer Networking: A Top-Down Approach", "author": "James F. Kurose", "publication_year": 2000},
+  {"title": "Hands-On Large Language Models", "author": "Jay Alammar, Maarten Grootendorst", "publication_year": 2024},
+  {"title": "Clean Code", "author": "Robert C. Martin", "publication_year": 2008},
+  {"title": "", "author": "Nobody", "publication_year": 2020},
+  {"title": "Book With A Bad Year", "author": "Test Author", "publication_year": "unknown"},
+  {"title": "Robert'); DROP TABLE books;--", "author": "Bobby Tables", "publication_year": 2007}
+]
