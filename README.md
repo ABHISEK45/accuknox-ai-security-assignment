@@ -32,10 +32,12 @@ docs/                 # sample output and the generated chart
 ```bash
 git clone https://github.com/ABHISEK45/accuknox-ai-security-assignment
 cd accuknox-ai-security-assignment
-python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+python3 -m venv .venv && source .venv/bin/activate     # Windows: py -m venv .venv, then .venv\Scripts\activate
 pip install -r requirements.txt
 python -m pytest -q                                     # 13 passed
 ```
+
+On macOS and Linux the command outside the virtual environment is `python3`; once `.venv` is active, `python` works.
 
 Start the local mock API in a second terminal (needed for Task 2, optional for Task 1):
 
